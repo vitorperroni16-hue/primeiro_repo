@@ -1,4 +1,4 @@
-# Olá, eu sou [Seu Nome]! 👋
+# Olá, eu sou Vitor Manoel! 👋
 
 [![GitHub followers](https://img.shields.io/github/followers/seuusername?style=social)](https://github.com/seuusername)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/seuusername)
@@ -35,7 +35,7 @@ Sou técnico especializado em aparelhos Apple com experiência em diagnóstico, 
 
 ## 📫 Como me encontrar
 
-- Email: [seu.email@exemplo.com](mailto:seu.email@exemplo.com)
+- Email: [vitorperroni16@gmail.com](vitorperroni16@gmail.com)
 - LinkedIn: [LinkedIn](https://linkedin.com/in/seuusername)
 - Portfólio: [Meu Portfólio](https://seuportfolio.com) - *em construção*
 
@@ -48,3 +48,4 @@ Sou técnico especializado em aparelhos Apple com experiência em diagnóstico, 
 ⭐️ Do [seuusername](https://github.com/seuusername)
 
 *"A tecnologia move o mundo, e eu quero ser parte dessa mudança."*
+
